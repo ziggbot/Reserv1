@@ -18,7 +18,7 @@ Environment:
 |---|---|---|
 | `SUPABASE_URL`, `SUPABASE_ANON_KEY` | yes | same project as the web app |
 | `PUBLIC_URL` | in production | the server's own https URL (used in OAuth metadata) |
-| `APP_URL` | no | web app URL shown in "open in the logger" links |
+| `APP_URL` | no | web app URL shown in "open in the logger" links (default https://reserv1.onrender.com/) |
 | `OAUTH_ISSUER`, `OAUTH_AUTHORIZE_URL`, `OAUTH_TOKEN_URL`, `OAUTH_REGISTRATION_URL` | no | override the authorization server advertised to clients; default is Supabase Auth |
 
 On Render: New → Web Service, root directory `server`, build `npm install`, start `npm start`.

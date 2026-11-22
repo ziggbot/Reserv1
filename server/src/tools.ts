@@ -23,7 +23,7 @@ import type { CompletedWorkout, Profile, WorkoutProgram } from '../../src/lib/ty
  * its system prompt, since here we do not own the prompt.
  */
 
-const APP_URL = process.env.APP_URL ?? 'https://ziggbot.github.io/Reserv1/'
+const APP_URL = process.env.APP_URL ?? 'https://reserv1.onrender.com/'
 
 interface Ctx {
   token: string

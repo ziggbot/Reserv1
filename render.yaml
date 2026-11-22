@@ -56,4 +56,4 @@ services:
       - key: PUBLIC_URL
         sync: false
       - key: APP_URL
-        value: https://ziggbot.github.io/Reserv1/
+        value: https://reserv1.onrender.com/

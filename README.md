@@ -40,11 +40,12 @@ user's own imported Swedish program passes through untouched.
 
 ## Hosting
 
-- **GitHub Pages**: `.github/workflows/pages.yml` builds and deploys on push.
-- **Render**: `render.yaml` is a Blueprint for a static site (build `npm ci && npm run build`,
-  publish `dist`, cache headers that let new deploys show up while hashed assets stay cached).
-  New → Blueprint → choose the repo → Apply. Set `VITE_SUPABASE_URL` / `VITE_SUPABASE_ANON_KEY`
+- **Render (primary)**: https://reserv1.onrender.com/ — `render.yaml` defines the static site
+  (build `npm ci && npm run build`, publish `dist`, cache headers that let new deploys show up while
+  hashed assets stay cached) and the MCP server. Set `VITE_SUPABASE_URL` / `VITE_SUPABASE_ANON_KEY`
   in the dashboard if you use cloud sync.
+- **GitHub Pages (mirror)**: https://ziggbot.github.io/Reserv1/ — `.github/workflows/pages.yml`
+  builds and deploys on push. Browser storage is per address, so pick one for your phone.
 
 Either host serves the app over HTTPS with a manifest and service worker, so it installs as a
 home-screen app on iPhone (Share → Add to Home Screen) and Android (Install app).
